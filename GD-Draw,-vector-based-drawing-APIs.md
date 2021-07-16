@@ -26,6 +26,9 @@ Current APIs status
 |   | gdContextStrokePreserve| Done |
 |   | gdContextFillPreserve | Done |
 |   | gdContextFill| Done |
+|   | gdContextSetSource| TBD |
+|  Gradient | | TBD |
+|  Pattern | | TBD |
 | Path | | |
 |  | gdContextNewPath | Done |
 |  | gdContextMoveTo | Done |
