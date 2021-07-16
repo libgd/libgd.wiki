@@ -19,6 +19,8 @@ Current APIs status
 |   | gdContextSetLineWidth | Done |
 |   | gdContextSetLineCap | Done |
 |   | gdContextSetLineJoin | Done |
+|   | gdContextSave | TBD |
+|   | gdContextRestore | TBD |
 |  Paint | | |
 |  | gdContextSetSourceRgba | Done |
 |   | gdContextSetSourceRgb | Done |
