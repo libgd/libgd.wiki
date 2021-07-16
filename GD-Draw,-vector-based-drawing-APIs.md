@@ -21,7 +21,7 @@ Current APIs status
 |   | gdContextSetLineJoin | Done |
 |  Paint | | |
 |  | gdContextSetSourceRgba | Done |
-|   | gdContextSetSourceRgb | TBD |
+|   | gdContextSetSourceRgb | Done |
 |   | gdContextSetFillRule| Done |
 |   | gdContextStrokePreserve| Done |
 |   | gdContextFillPreserve | Done |
