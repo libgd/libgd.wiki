@@ -12,7 +12,13 @@ Current APIs status
 |   | gdContextCreate | Done |
 |   | gdContextDestroy | Done |
 |   | gdContextClip | Done |
-|   | gdContextClipPreserve| Done |
+|   | gdContextClipPreserve | Done |
+|   | gdContextSetDash | In Progress |
+|   | gdContextGetDash | In Progress |
+|   | gdContextGetDashCount | In Progress |
+|   | gdContextSetLineWidth | Done |
+|   | gdContextSetLineCap | Done |
+|   | gdContextSetLineJoin | Done |
 |  Paint | | |
 |  | gdContextSetSourceRgba | Done |
 |   | gdContextSetSourceRgb | TBD |
