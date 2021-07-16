@@ -16,10 +16,10 @@ Current APIs status
 |  Paint | | |
 |  | gdContextSetSourceRgba | Done |
 |   | gdContextSetSourceRgb | TBD |
-|   | gdContextSetFillRule| TBD |
-|   | gdContextStrokePreserve| TBD |
-|   | gdContextFillPreserve | TBD |
-|   | gdContextFill| TBD |
+|   | gdContextSetFillRule| Done |
+|   | gdContextStrokePreserve| Done |
+|   | gdContextFillPreserve | Done |
+|   | gdContextFill| Done |
 | Path | | |
 |  | gdContextNewPath | Done |
 |  | gdContextMoveTo | Done |
