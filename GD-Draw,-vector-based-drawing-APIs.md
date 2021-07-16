@@ -44,7 +44,7 @@ Current APIs status
 | Transform | | |
 |  | gdContextScale | Done |
 |  | gdContextTranslate | Done |
-|  | gdContextRotate | TBD |
+|  | gdContextRotate | Done |
 |  | gdContextTransform | TBD |
 
 
