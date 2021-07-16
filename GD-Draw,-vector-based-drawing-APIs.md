@@ -8,7 +8,7 @@ Current APIs status
 
 | API Group     | Name | Status |
 | ------------- | ------------- | ------------- |
-| Core  |  Context  | Done |
+| Core  |  | |
 |   | gdContextCreate | Done |
 |   | gdContextDestroy | Done |
 |   | gdContextClip | Done |
