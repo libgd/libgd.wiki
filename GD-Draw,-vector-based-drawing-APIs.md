@@ -47,5 +47,9 @@ Current APIs status
 |  | gdContextRotate | Done |
 |  | gdContextTransform | TBD |
 
+# TODOS
 
+* Remove the intermediate format for paths and directly rely on FT Stroker
+* Refactor FT Stroker and Raster to be tighter integrated with GD
+* Once refactored, dashes and other advanced features can be implemented efficiently
 
