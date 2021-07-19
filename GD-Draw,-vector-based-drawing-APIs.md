@@ -29,6 +29,8 @@ Current APIs status
 |   | gdContextFillPreserve | Done |
 |   | gdContextFill| Done |
 |   | gdContextSetSource| TBD |
+|   | gdContextSetSourceSurface | in progress |
+
 |  Gradient | | TBD |
 |  Pattern | | TBD |
 | Path | | |
