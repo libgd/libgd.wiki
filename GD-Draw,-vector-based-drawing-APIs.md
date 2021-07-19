@@ -52,4 +52,5 @@ Current APIs status
 * Remove the intermediate format for paths and directly rely on FT Stroker
 * Refactor FT Stroker and Raster to be tighter integrated with GD
 * Once refactored, dashes and other advanced features can be implemented efficiently
+* refactor gd_matrix and share implementation with gd_path_matrix, exact same ops at the end
 
