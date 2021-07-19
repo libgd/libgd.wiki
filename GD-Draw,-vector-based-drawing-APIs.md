@@ -22,7 +22,7 @@ Current APIs status
 |   | gdContextSave | TBD |
 |   | gdContextRestore | TBD |
 |  Paint | | |
-|  | gdContextSetSourceRgba | Done |
+|   | gdContextSetSourceRgba | Done |
 |   | gdContextSetSourceRgb | Done |
 |   | gdContextSetFillRule| Done |
 |   | gdContextStrokePreserve| Done |
@@ -30,6 +30,7 @@ Current APIs status
 |   | gdContextFill| Done |
 |   | gdContextSetSource| TBD |
 |   | gdContextSetSourceSurface | in progress |
+|   | tensor mesh/pattern | TBD |
 |  Gradient | | TBD |
 |  Pattern | | TBD |
 | Path | | |
