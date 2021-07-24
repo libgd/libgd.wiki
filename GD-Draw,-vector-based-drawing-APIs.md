@@ -61,6 +61,7 @@ Current APIs status
 ![Arc filled with image](https://github.com/libgd/libgd/blob/features/surface/examples/images/path_arcfillimage.png)
 [examples/path_arcfillimage.c](https://github.com/libgd/libgd/blob/features/surface/examples/path_arcfillimage.c)
 
+
 ![Pattern with repeat mode](https://github.com/libgd/libgd/blob/features/surface/examples/images/path_pattern.png)
 [examples/path_pattern.c](https://github.com/libgd/libgd/blob/features/surface/examples/path_pattern.c)
 
