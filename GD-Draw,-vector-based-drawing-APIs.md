@@ -32,7 +32,7 @@ Current APIs status
 |   | gdContextSetSourceSurface | in progress |
 |   | tensor mesh/pattern | TBD |
 |  Gradient | | TBD |
-|  Pattern | | TBD |
+|  Pattern | | Done |
 | Path | | |
 |  | gdContextNewPath | Done |
 |  | gdContextMoveTo | Done |
