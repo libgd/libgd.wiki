@@ -56,3 +56,14 @@ Current APIs status
 * Once refactored, dashes and other advanced features can be implemented efficiently
 * refactor gd_matrix and share implementation with gd_path_matrix, exact same ops at the end
 
+# Examples
+
+![Arc filled with image](https://github.com/libgd/libgd/blob/features/surface/examples/images/path_arcfillimage.png)
+[examples/path_arcfillimage.c](https://github.com/libgd/libgd/blob/features/surface/examples/path_arcfillimage.c)
+
+![Pattern with repeat mode](https://github.com/libgd/libgd/blob/features/surface/examples/images/path_pattern.png)
+[examples/path_pattern.c](https://github.com/libgd/libgd/blob/features/surface/examples/path_pattern.c)
+
+
+![Simple path, rotated with Surface source](https://github.com/libgd/libgd/blob/features/surface/examples/images/path_imagesource.png)
+[examples/path_imagesource.c](https://github.com/libgd/libgd/blob/features/surface/examples/path_imagesource.c)
