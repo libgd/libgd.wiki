@@ -28,11 +28,18 @@ Current APIs status
 |   | gdContextStrokePreserve| Done |
 |   | gdContextFillPreserve | Done |
 |   | gdContextFill| Done |
-|   | gdContextSetSource| TBD |
-|   | gdContextSetSourceSurface | in progress |
+|   | gdContextSetSource| Done |
+|   | gdContextPaint| Done |
+|   | gdContextSetSourceSurface| done |
 |   | tensor mesh/pattern | TBD |
 |  Gradient | | TBD |
-|  Pattern | | Done |
+|  Pattern | | |
+|  | gdPathPatternCreate| Done |
+|  | gdPathPatternDestroy| Done |
+|  | gdPathPatternSetExtend| Done |
+|  | gdPathPatternSetMatrix| Done |
+|  | gdContextSetSource| Done |
+|  | gdPaintCreateFromPattern| Done |
 | Path | | |
 |  | gdContextNewPath | Done |
 |  | gdContextMoveTo | Done |
