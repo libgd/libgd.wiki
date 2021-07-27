@@ -65,8 +65,6 @@ Current APIs status
 
 # Examples
 
-https://github.com/libgd/libgd/blob/features/surface/examples/images/ft2.png
-
 ![Text rendered by the GD, using Freetype to handle the font](https://github.com/libgd/libgd/blob/features/surface/examples/images/ft2.png)
 [examples/ft2.c](https://github.com/libgd/libgd/blob/features/surface/examples/ft2.c)
 
