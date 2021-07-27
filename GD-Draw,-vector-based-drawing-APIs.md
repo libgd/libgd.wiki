@@ -55,6 +55,7 @@ Current APIs status
 |  | gdContextTranslate | Done |
 |  | gdContextRotate | Done |
 |  | gdContextTransform | Done|
+| Text |  | In Progress |
 
 # TODOS
 
