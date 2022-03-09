@@ -67,9 +67,7 @@ Or the equivalent for your Linux distribution.
 
 | Note: |
 |---|
-| This might not install the latest, most-cutting edge version of
-`gd`, depending on the Linux distribution you are running and how current
-their `gd` packages are at the moment. | 
+| This might not install the latest, most-cutting edge version of `gd`, depending on the Linux distribution you are running and how current their `gd` packages are at the moment. | 
 
 ## How do I load an image file from a buffer in memory?
 
